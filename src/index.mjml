@@ -1,0 +1,438 @@
+<mjml>
+  <mj-head>
+    <mj-attributes>
+      <mj-image padding="0" />
+
+      <mj-wrapper padding="0" />
+
+      <mj-section padding-left="60px" padding-right="60px" padding-top="0" padding-bottom="0" />
+
+      <mj-column padding="0" />
+
+      <mj-divider padding="0" border-color="#eee8e4" border-width="2px" />
+
+      <mj-text padding-left="0" padding-right="0" padding-top="0" padding-bottom="0" color="#333333" font-family="Arial,sans-serif" font-size="16px" line-height="24px" align="justify" />
+
+      <mj-button padding="0" />
+    </mj-attributes>
+
+    <mj-style>
+      * { box-sizing: border-box; } .link:hover { color: #666666 !important; } @media only screen and (max-width: 480px) { .mobile-padding-zero > table > tbody > tr > td { padding: 0 !important; } .mobile-padding-top { padding-top: 20px
+      !important; } }
+    </mj-style>
+
+    <mj-style inline="inline"> .shadow { box-shadow: 3px 0 3px -3px #CCCCCC, -3px 0 3px -3px #CCCCCC; } .content-background { background-color: #FAFAFA; } .link { color: #333333; } </mj-style>
+
+    <mj-title>Order #65000500</mj-title>
+
+    <mj-preview>Thanks for your order!</mj-preview>
+  </mj-head>
+
+  <mj-body background-color="#EBEBEB">
+    <mj-raw>
+      <!-- Header -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-size="32px" letter-spacing="2px" line-height="36px" align="center" font-family="Helvetica,sans-serif" color="#777272"> RIVER ISLAND </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="0" padding-right="0">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Order Message -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="40px">
+      <mj-column>
+        <mj-text font-size="24px" line-height="32px" font-weight="bold">We've got it!</mj-text>
+
+        <mj-text padding-top="20px"> Hi Smiles Davis, </mj-text>
+
+        <mj-text padding-top="20px"> Thanks for your order! We will track it and let you know when it's on it's way to you. </mj-text>
+
+        <mj-text padding-top="20px"> Order number: <strong>#65000500</strong> </mj-text>
+
+        <mj-text padding-top="20px"> Estimated delivery: <strong>Friday, 24 Feb</strong> </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="40px" padding-right="40px">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Collection Address -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-weight="bold">Collection Address</mj-text>
+
+        <mj-text padding-top="10px"> Smiles Davis Dessler </mj-text>
+
+        <mj-text> Unit 57 and 61-65, Warwickshire, CV11DX, </mj-text>
+
+        <mj-text> United Kingdom </mj-text>
+
+        <mj-text padding-top="20px" font-weight="bold"> Delivery Type </mj-text>
+
+        <mj-text padding-top="10px">Standard</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="40px" padding-right="40px">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Order Items -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-weight="bold">Your items in this order</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="30px">
+      <mj-column css-class="mobile-padding-zero" padding-right="10px">
+        <mj-image src="./images/product-1.jpg" alt="Product 1" height="150px" />
+      </mj-column>
+
+      <mj-column css-class="mobile-padding-zero" padding-left="10px">
+        <mj-text css-class="mobile-padding-top"> Black slim fit ripped turn up denim shorts </mj-text>
+
+        <mj-text padding-top="10px" font-size="14px" line-height="20px" color="#757575"> SKU: 6048144 </mj-text>
+
+        <mj-text font-size="14px" line-height="20px" color="#757575"> Size: 32 (UK) </mj-text>
+
+        <mj-text padding-top="20px" align="right" font-weight="bold" font-size="20px" line-height="26px"> &#163;36.00 </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column css-class="mobile-padding-zero" padding-right="10px">
+        <mj-image src="./images/product-2.jpg" alt="Product 2" height="150px" />
+      </mj-column>
+
+      <mj-column css-class="mobile-padding-zero" padding-left="10px">
+        <mj-text css-class="mobile-padding-top"> Blue slim fit ripped large denim shorts </mj-text>
+
+        <mj-text padding-top="10px" font-size="14px" line-height="20px" color="#757575"> SKU: 6048150 </mj-text>
+
+        <mj-text font-size="14px" line-height="20px" color="#757575"> Size: 30 (UK) </mj-text>
+
+        <mj-text padding-top="20px" align="right" font-weight="bold" font-size="20px" line-height="26px"> &#163;36.00 </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="30px" padding-left="40px" padding-right="40px">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Total Amount -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-group>
+        <mj-column vertical-align="middle">
+          <mj-text align="left"> Subtotal </mj-text>
+
+          <mj-text align="left"> (excl. promo) </mj-text>
+        </mj-column>
+
+        <mj-column vertical-align="middle">
+          <mj-text align="right"> &#163;72.00 </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="10px">
+      <mj-group>
+        <mj-column>
+          <mj-text align="left"> 20% off </mj-text>
+        </mj-column>
+
+        <mj-column>
+          <mj-text align="right"> -&#163;14.40 </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="10px">
+      <mj-group>
+        <mj-column vertical-align="middle">
+          <mj-text align="left"> Standard delivery </mj-text>
+
+          <mj-text align="left" font-size="12px" line-height="16px"> Incl. VAT </mj-text>
+        </mj-column>
+
+        <mj-column vertical-align="middle">
+          <mj-text align="right"> &#163;0.00 </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="10px">
+      <mj-group>
+        <mj-column>
+          <mj-text align="left" font-weight="bold" font-size="24px" line-height="32px"> Total Paid </mj-text>
+        </mj-column>
+
+        <mj-column>
+          <mj-text align="right" font-weight="bold" font-size="24px" line-height="32px"> &#163;57.46 </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="40px" padding-right="40px">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Payment methods -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-weight="bold">Payment methods</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="10px">
+      <mj-group>
+        <mj-column vertical-align="middle">
+          <mj-text align="left"> ****5789 Mastercard </mj-text>
+        </mj-column>
+
+        <mj-column vertical-align="middle">
+          <mj-text align="right"> &#163;57.46 </mj-text>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-weight="bold">Billing Address</mj-text>
+
+        <mj-text padding-top="10px"> Smiles Davis Dessler </mj-text>
+
+        <mj-text> 18 Congleton Close, Coventry, CV66LH, United Kingdom </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="40px" padding-right="40px">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Other Questions -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-text font-weight="bold">Any other questions?</mj-text>
+
+        <mj-text padding-top="10px">For everything else you may need to know</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-button href="#" background-color="#FAFAFA" color="#333333" border="2px solid #333333" font-weight="bold" width="100%"> DELIVERY </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-button href="#" background-color="#FAFAFA" color="#333333" border="2px solid #333333" font-weight="bold" width="100%"> ORDER </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-button href="#" background-color="#FAFAFA" color="#333333" border="2px solid #333333" font-weight="bold" width="100%"> RETURNS </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px">
+      <mj-column>
+        <mj-button href="#" background-color="#FAFAFA" color="#333333" border="2px solid #333333" font-weight="bold" width="100%"> VIEW FAQS </mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="40px">
+      <mj-column>
+        <mj-text font-weight="bold">Thanks for shopping with us,</mj-text>
+        <mj-image padding-top="10px" align="left" src="./images/signature.png" alt="Signature" />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="40px" padding-left="0" padding-right="0">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Links -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="10px" padding-left="0" padding-right="0">
+      <mj-column padding-left="20px" padding-right="20px" padding-top="5px" padding-bottom="5px">
+        <mj-text align="center" font-size="18px" line-height="24px">
+          <a class="link" href="#">Shop online</a>
+        </mj-text>
+      </mj-column>
+
+      <mj-column padding-left="20px" padding-right="20px" padding-top="5px" padding-bottom="5px">
+        <mj-text align="center" font-size="18px" line-height="24px">
+          <a class="link" href="#">Store locator</a>
+        </mj-text>
+      </mj-column>
+
+      <mj-column padding-left="20px" padding-right="20px" padding-top="5px" padding-bottom="5px">
+        <mj-text align="center" font-size="18px" line-height="24px">
+          <a class="link" href="#">My account</a>
+        </mj-text>
+      </mj-column>
+
+      <mj-column padding-left="20px" padding-right="20px" padding-top="5px" padding-bottom="5px">
+        <mj-text align="center" font-size="18px" line-height="24px">
+          <a class="link" href="#">Contact us</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="10px" padding-left="0" padding-right="0">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Social media links -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="80px" padding-right="80px">
+      <mj-column>
+        <mj-text align="center" font-weight="bold" font-size="20px" line-height="26px">Follow us</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="10px" padding-left="80px" padding-right="80px">
+      <mj-group>
+        <mj-column>
+          <mj-image href="#" align="center" src="./images/facebook.png" alt="Facebook" width="25px" />
+        </mj-column>
+
+        <mj-column>
+          <mj-image href="#" align="center" src="./images/twitter.png" alt="Twitter" width="25px" />
+        </mj-column>
+
+        <mj-column>
+          <mj-image href="#" align="center" src="./images/instagram.png" alt="Instagram" width="25px" />
+        </mj-column>
+
+        <mj-column>
+          <mj-image href="#" align="center" src="./images/pinterest.png" alt="Pinterest" width="25px" />
+        </mj-column>
+
+        <mj-column>
+          <mj-image href="#" align="center" src="./images/youtube.png" alt="Youtube" width="25px" />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Divider -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="0" padding-right="0">
+      <mj-column>
+        <mj-divider />
+      </mj-column>
+    </mj-section>
+
+    <mj-raw>
+      <!-- Footer -->
+    </mj-raw>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="40px" padding-right="40px">
+      <mj-group>
+        <mj-column padding-right="10px">
+          <mj-image href="#" width="120px" align="right" src="./images/apple-store.png" alt="Apple Store" />
+        </mj-column>
+
+        <mj-column padding-left="10px">
+          <mj-image href="#" width="120px" align="left" src="./images/google-play.png" alt="Google Play" />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="0" padding-right="0">
+      <mj-column>
+        <mj-text align="center" font-size="14px" line-height="20px">
+          <a class="link" href="#">Refer a friend</a> &nbsp; | &nbsp; <a class="link" href="#">T & Cs</a> &nbsp; | &nbsp;
+          <a class="link" href="#">Privacy policy</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="content-background shadow" padding-top="20px" padding-left="20px" padding-right="20px" padding-bottom="20px">
+      <mj-column>
+        <mj-text align="center" font-size="12px" line-height="16px" color="#757575"> Registered address: Chelase House, Westgate, London, W5 1DR Registered in England No: 623995 </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

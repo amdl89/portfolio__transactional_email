@@ -21,7 +21,7 @@
       !important; } }
     </mj-style>
 
-    <mj-style inline="inline"> .shadow { box-shadow: 3px 0 3px -3px #CCCCCC, -3px 0 3px -3px #CCCCCC; } .content-background { background-color: #FAFAFA; } .link { color: #333333; } </mj-style>
+    <mj-style inline="inline"> .shadow { box-shadow: 3px 0 3px -3px #CCCCCC, -3px 0 3px -3px #CCCCCC; } .content-background { background-color: #FFFFFF; } .link { color: #333333; } </mj-style>
 
     <mj-title>Order #65000500</mj-title>
 
